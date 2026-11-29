@@ -1,0 +1,22 @@
+>> title: Bourbon Pecan Pie
+>> servings: 8
+>> date: 2026-11-29
+>> dish: pecan pie
+>> source: Julia Reed, New York Times Cooking
+>> source: https://cooking.nytimes.com/recipes/1766-bourbon-pecan-pie
+>> summary: Corn syrup based recipe.
+>> keywords: pecan, pie, corn syrup, bourbon
+
+# Pie
+
+:preheat #{oven|375F}.
+:toast @{pecans|2 cups} => _{toasted pecans}.
+:mix together @{eggs|3}, @{brown sugar|1/2 cup}, @{light corn syrup|1/2 cup}, @{dark corn syrup|1/2 cup}, @{butter|1/3 cup|melted}, @{bourbon|3 tbsp}, @{vanilla extract|1 tsp}, @{salt|1/4 tsp} until well blended => _custard.
+:{chop|coursely} _{toasted pecans} => _{chopped pecans}.
+:spread _{chopped pecans} on the bottom of a @{pie shell|9 inch|unbaked}.
+:pour _custard over _{chopped pecans} => _pie.
+:{bake|40-50 minutes} _pie, until set around edges but still slightly loose in the center. It will continue to set as it cools.
+:cool _pie on rack.
+
+>> note: Reserve some untoasted whole pecans for topping the pie before baking; using pre-toasted may result in burnt pecans.
+>> note: Bake on a sheet pan in case of overflowing.
