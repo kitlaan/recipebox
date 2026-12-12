@@ -13,13 +13,13 @@
 :add @{spent grain|3 cups|wet}, @{flour|3-5 cups}, @{salt|1%pinch} to _yeast, knead until smooth => _dough.
   (all-purpose or bread flour both work; add flour until the dough is not sticky, since grain hydration varies)
 :transfer _dough to #{oiled bowl} and cover.
-:{rise|about 1 hour} _dough until doubled.
+:{rise|about 1 hour|until doubled} _dough.
 
 # Bake
 
 :punch down _dough and split into two #{loaf pan} => _loaves.
-:{rise|about 1 hour} _loaves until doubled.
-:{bake|30-40 min} _loaves at #{oven|375F} until the internal temp is 210F, if you have a probe thermometer.
+:{rise|about 1 hour|until doubled} _loaves.
+:{bake|30-40 min|until the internal temp is 210F} _loaves at #{oven|375F}; check with a probe thermometer if you have one.
 :{rest|1 hour} _loaves before eating.
 
 >> note: Rise time depends on temperature; at mid-60s house temps it took longer.

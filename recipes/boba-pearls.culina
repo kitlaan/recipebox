@@ -18,10 +18,10 @@
 
 # Pearls
 
-:heat @{water|6 tbsp}, @{dark brown sugar|4 tbsp} in #pot until dissolved => _syrup.
-:mix @{tapioca flour|1/3 cup} into _syrup QUICKLY until smooth => _paste.
+:{heat|until dissolved} @{water|6 tbsp}, @{dark brown sugar|4 tbsp} in #pot => _syrup.
+:{mix|until smooth} @{tapioca flour|1/3 cup} into _syrup QUICKLY => _paste.
   (if you wait, it clumps and needs extra mashing)
-:fold _paste into @{tapioca flour|2/3 cup} on a work surface with #scraper until mostly incorporated or cool enough to handle, then knead until all the flour is absorbed => _dough.
+:{fold|until mostly incorporated or cool enough to handle} _paste into @{tapioca flour|2/3 cup} on a work surface with #scraper; then knead until all the flour is absorbed => _dough.
   (it stays a little tacky; resist adding more flour)
 :roll _dough in chunks into cylinders, at most 1 cm in diameter => _cylinders.
   (the cylinder size sets the pearl size; go smaller if you want them straw-able)
@@ -46,7 +46,7 @@
 
 # Milk tea
 
-:heat @{black tea|loose leaf} with @{milk|several cups} in #pot over low heat until the milk is steaming => _tea.
+:{heat|until the milk is steaming} @{black tea|loose leaf} with @{milk|several cups} in #pot over low heat => _tea.
 :brew _tea off the heat to taste; longer is stronger.
 :serve _tea chilled or over lots of ice with _{syrup pearls}.
 

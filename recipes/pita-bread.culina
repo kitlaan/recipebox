@@ -12,8 +12,8 @@
 
 :mix @{all-purpose flour|3 cups}, @{yeast|2 tsp}, @{kosher salt|1 tsp}, @{sugar|1 tbsp} in #{mixing bowl} => _dough.
 :add @{olive oil|2 tbsp} and @{warm water|1 1/4 cups} to _dough, combine into a loose dough.
-:{knead|about 10 min} _dough by hand until smooth.
-:{rise|60-90 min} _dough in #{oiled bowl} covered with #{damp towel} until doubled; time depends on your temperature.
+:{knead|about 10 min|until smooth} _dough by hand.
+:{rise|60-90 min|until doubled} _dough in #{oiled bowl} covered with #{damp towel}; time depends on your temperature.
 :punch down _dough and divide into 8 pieces => _{pita rounds|8}.
 :{rest|20 min} _{pita rounds}.
 

@@ -12,9 +12,9 @@
 :mix @{all-purpose flour|4 cups}, @{bread flour|1 cup}, @{yeast|1 tsp}, @{salt|2 tsp} in #bowl => _flour.
 :combine @{warm water|1 1/2 cups}, @{sourdough discard|1/2 cup|straight from the fridge} => _liquid.
 :{rest|a few minutes} _liquid, then check for yeast activity.
-:mix and knead _liquid, _flour, @{oil|3 tbsp} until smooth => _dough.
+:{mix|until smooth} and knead _liquid, _flour, @{oil|3 tbsp} => _dough.
   (add flour if it is too wet for you, but it should be sticky and tacky)
-:{proof|about 1 hour} _dough in #{oiled bowl} until roughly doubled.
+:{proof|about 1 hour|until roughly doubled} _dough in #{oiled bowl}.
 
 # Shape
 
@@ -30,6 +30,6 @@
 
 :preheat #{oven|400F} during the rest.
 :{bake|about 20 min} _loaf.
-:{rest|until cool} _loaf before slicing.
+:{rest|until cool} _loaf; then slice.
 
 >> note: Leftover garlic aioli (garlic, oil, and salt pounded into an emulsion) is wonderful mixed into the herbs, or brushed over the bread after baking.

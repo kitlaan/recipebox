@@ -14,9 +14,9 @@
 # Dough
 
 :{proof|a few min} @{whole milk|290 g}, @{active dry yeast|4 g}, @{sugar|26 g}, @{sweetened condensed milk|13 g} in #{stand mixer} bowl => _starter.
-:mix @{bread flour|440 g} into _starter at low speed, about 2 min until incorporated => _dough.
+:{mix|about 2 min|until incorporated} @{bread flour|440 g} into _starter at low speed => _dough.
 :{mix|6 min} @{salt|9 g} slowly into _dough at medium speed.
-:{mix|6 min} @{butter|53 g|room temp, in chunks} into _dough until smooth and glossy; dough temp should be 79-82F.
+:{mix|6 min|until smooth and glossy} @{butter|53 g|room temp, in chunks} into _dough; dough temp should be 79-82F.
 :{rest|about 60 min} _dough for bulk ferment.
 
 # Shape
@@ -25,7 +25,7 @@
 :{rest|20 min} _{dough pieces} under #{damp towel}.
 :roll _{dough pieces} into 4 x 6 in rectangles, pinch down one end, and roll lengthwise with the pinched end down.
 :form _{dough pieces} into U shapes and place in #{Pullman pan|13x4 in}, alternating the facing of the U's => _loaf.
-:{proof|about 1 hour} _loaf at #{proofer|90F} and 85% humidity until the dough rises to about 80% of the pan.
+:{proof|about 1 hour|until the dough rises to about 80% of the pan} _loaf at #{proofer|90F} and 85% humidity.
 
 # Bake
 

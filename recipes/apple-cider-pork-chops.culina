@@ -17,10 +17,10 @@
 
 # Sauce
 
-:cook @{onion|1|sliced}, @{apple|2|small, sliced} in #skillet until the onions start to caramelize => _{onions and apples}.
+:{cook|until the onions start to caramelize} @{onion|1|sliced}, @{apple|2|small, sliced} in #skillet => _{onions and apples}.
 :{simmer|15-20 min} _pork, _{onions and apples}, @{sage|1 tsp}, @{apple cider|1 cup} in #skillet => _braise.
 :lift the pork out of _braise, and the apples too if you do not want them mushy, leaving the sauce in the skillet => _chops + _sauce.
-:simmer _sauce until the liquid reduces; add @cream to thicken.
+:{simmer|until the liquid reduces} _sauce; add @cream to thicken.
 :return _chops to _sauce to bring back to temperature before serving.
 :serve _chops and _sauce with the apples.
 
