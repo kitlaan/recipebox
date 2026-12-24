@@ -14,3 +14,6 @@ source = true
 source_link = "https://github.com/kitlaan/recipebox/blob/main/{path}"
 # The footer: where the recipes live.
 repository = "https://github.com/kitlaan/recipebox"
+# Also write recipes.json: mostlyuseful-blog builds this repo and wraps
+# the recipes in its own pages.
+json = true
